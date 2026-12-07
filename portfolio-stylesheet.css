@@ -1,3 +1,266 @@
 body{
     background-color: #F3E9DC;
+    margin:0px;
+}
+/* Tekstformatering */
+h1{
+    color: #0F0B0A;
+    font-family: "passion one", arial, helvetica, sans-serif;
+    font-weight: 600;
+    font-size:60px;
+    margin-bottom:0px;
+}
+h2{
+    color: #49689A;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size:32px;
+    margin-top:0px;
+}
+p{
+    color: #0F0B0A;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-size:24px;
+}
+/* Generel container */
+.container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:60%;
+    margin-right:auto;
+    margin-left:auto;
+}
+/* container til overskrifter/centreret tekst */
+.container-center{
+    display:flex;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    width:60%;
+    margin-right:auto;
+    margin-left:auto;
+}
+/* container til thumbnails til projekt-siden */
+.container-thumb{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    width:30%;
+    height:auto;
+    a>img{
+        width:100%;
+        border:#F3E9DC;
+        border-style:solid;
+        border-width:4px;
+        transition-duration: 0.3s;
+    }
+    a>img:hover{
+        width:100%;
+        border:#E75E27;
+        border-style:solid;
+        border-width:4px;
+        transition-duration: 0.3s;
+    }
+    a{
+        text-decoration: none;
+        color:#0F0B0A;
+        transition-duration: 0.3s;
+    }
+    a:hover{
+        color:#E75E27;
+        transition-duration: 0.3s;
+    }
+}
+.container-thumb:hover{
+    img{
+        width:100%;
+        border:#E75E27;
+        border-style:solid;
+        border-width:4px;
+        transition-duration: 0.3s;
+    }
+    a{
+      color:#E75E27;
+        transition-duration: 0.3s;  
+    }
+}
+/* alle knapper på siden skal se sådan ud */
+a.button {
+    transition-duration: 0.3s;
+    border:#E75E27;
+  border-style:solid;
+    border-width: 7px;
+  border-radius:60px;
+  background-color: #E75E27;
+  padding:13px 18px;
+  text-align: center;
+  cursor: pointer;
+    text-decoration:none;
+    color:#F3E9DC;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-weight: 500;
+    font-size:24px;
+
+}
+a.button:hover{
+    border:#E75E27;
+    border-style:solid;
+    border-width: 7px;
+    background-color: #F3E9DC;
+    color:#E75E27;
+    transition-duration: 0.3s;
+}
+/* formatering til home-page billedet i toppen */
+#home-image{
+    overflow:hidden;
+    width:100%;
+    height:280px;
+}
+#home-image>img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.header{
+    display:flex;
+    background-color:#823329;
+    width:auto;
+    height:125px;
+    justify-content: space-between;
+    padding-left:5%;
+    padding-right:5%;
+    align-items:center;
+}
+/* Formatering af links i header */
+.nav-link{
+    a{
+        text-decoration:none;
+        color:#F3E9DC;
+        transition-duration: 0.3s;
+    }
+    a:hover{
+        color:#E75E27;
+        transition-duration: 0.3s;
+    }
+}
+.footer{
+    display:flex;
+    background-color:#823329;
+    width:auto;
+    height:160px;
+    justify-content: space-between;
+    padding-left:5%;
+    padding-right:5%;
+}
+/* Container til kontaktinformation i footer */
+.footer__kontakt{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.footer > ul{
+    color:#F3E9DC;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-weight: 500;
+    font-size:24px;
+    list-style-type:none;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    justify-content:space-around;
+}
+.footer-kontakt{
+    color:#F3E9DC;
+}
+
+/* Til mindre skærme */
+@media(max-width: 979px){
+.header > ul{
+    color:#F3E9DC;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-weight: 500;
+    font-size:24px;
+    list-style-type:none;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-end;
+    justify-content:space-around;
+    width:60%;
+}
+.container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:75%;
+    margin-right:auto;
+    margin-left:auto;
+    margin-bottom:20px;
+}
+/* Inddeling af indhold i højre og venstre side af containeren */
+.container-flex-left{
+    display:flex;
+    flex-direction: column;
+    margin:0px;
+    justify-content: left;
+}
+.container-flex-right{
+    display:flex;
+    flex-direction: column;
+    margin:0px;
+    justify-content:right;
+}
+.container-thumb{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    width:auto;
+}
+}
+/* Til større skærme */
+@media(min-width: 980px){
+.header > ul{
+    color:#F3E9DC;
+    font-family: "cabin", arial, helvetica, sans-serif;
+    font-weight: 500;
+    font-size:24px;
+    list-style-type:none;
+    display:flex;
+    justify-content:space-around;
+    width:60%;
+}
+.container{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:60%;
+    margin-right:auto;
+    margin-left:auto;
+    justify-content: space-between;
+    margin-bottom:20px;
+}
+/* Inddeling af indhold i højre og venstre side af containeren */
+.container-flex-left{
+    display:flex;
+    flex-direction: column;
+    margin:0px;
+    justify-content: left;
+    margin-right:5%
+}
+.container-flex-right{
+    display:flex;
+    flex-direction: column;
+    margin:0px;
+    justify-content:right;
+    margin-left:5%
+}
+}
+.container--button{
+    display:flex;
+    width:40%;
+    justify-content: space-around;
 }
