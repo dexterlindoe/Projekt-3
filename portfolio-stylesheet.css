@@ -43,6 +43,7 @@ p{
     width:60%;
     margin-right:auto;
     margin-left:auto;
+    img{max-width: 100%;}
 }
 .container-star{
     display:flex;
@@ -99,6 +100,20 @@ p{
       color:#E75E27;
         transition-duration: 0.3s;  
     }
+}
+/* container til projektbilleder */
+.container-projekt{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:60%;
+    margin-right:auto;
+    margin-left:auto;
+    justify-content: space-between;
+    img{max-width:50%}
+}
+.container-projekt--column{
+    flex-direction:column;
 }
 /* alle knapper på siden skal se sådan ud */
 a.button {
@@ -238,6 +253,18 @@ a.button:hover{
     align-items:center;
     text-align:center;
     width:auto;
+}
+.container-projekt{
+    flex-direction:column;
+    align-items:center;
+    width:75%;
+    margin-right:auto;
+    margin-left:auto;
+    justify-content: space-between;
+    img{max-width:100%}
+}
+.container-center{
+    width:75%;
 }
 }
 /* Til større skærme */
