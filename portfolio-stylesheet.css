@@ -1,6 +1,7 @@
 body{
     background-color: #F3E9DC;
     margin:0px;
+    padding-top:125px;
 }
 /* Tekstformatering */
 h1{
@@ -31,8 +32,9 @@ p{
     width:60%;
     margin-right:auto;
     margin-left:auto;
+    justify-content: space-between;
 }
-/* container til overskrifter/centreret tekst */
+/* container til overskrifter/centreret tekst og billeder */
 .container-center{
     display:flex;
     align-items:center;
@@ -41,6 +43,17 @@ p{
     width:60%;
     margin-right:auto;
     margin-left:auto;
+}
+.container-star{
+    display:flex;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    height:150px;
+    width:60%;
+    margin-right:auto;
+    margin-left:auto;
+
 }
 /* container til thumbnails til projekt-siden */
 .container-thumb{
@@ -125,6 +138,11 @@ a.button:hover{
     object-fit:cover;
 }
 .header{
+    position: fixed;
+    top:0;
+    right:0;
+    left:0;
+    z-index: 1;
     display:flex;
     background-color:#823329;
     width:auto;
@@ -194,6 +212,7 @@ a.button:hover{
 .container{
     display:flex;
     flex-direction:column;
+    flex-wrap:wrap;
     align-items:center;
     width:75%;
     margin-right:auto;
@@ -233,15 +252,6 @@ a.button:hover{
     justify-content:space-around;
     width:60%;
 }
-.container{
-    display:flex;
-    flex-direction:row;
-    align-items:center;
-    width:60%;
-    margin-right:auto;
-    margin-left:auto;
-    justify-content: space-between;
-    margin-bottom:20px;
 }
 /* Inddeling af indhold i højre og venstre side af containeren */
 .container-flex-left{
@@ -257,7 +267,6 @@ a.button:hover{
     margin:0px;
     justify-content:right;
     margin-left:5%
-}
 }
 .container--button{
     display:flex;
